@@ -1,0 +1,12 @@
+{
+  "name": "todoist-manager",
+  "version": "1.0.0",
+  "description": "Webhook server triggered when new tasks are added to Todoist",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["todoist", "webhook"],
+  "license": "MIT"
+}
